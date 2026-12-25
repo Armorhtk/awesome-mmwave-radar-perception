@@ -1049,6 +1049,7 @@
             <div class="paper-meta">
               <span class="badge" title="${escapeHtml(paper.publication)}">${escapeHtml(venue)}</span>
               <span class="badge-year">${escapeHtml(paper.year || "-")}</span>
+              ${paper.preprint_url ? `<a class="badge" href="${escapeHtml(paper.preprint_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">arXiv</a>` : ""}
               ${artifactMarkup(paper)}
             </div>
           </summary>
