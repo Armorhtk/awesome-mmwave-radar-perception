@@ -831,7 +831,7 @@
       return PAPERS.filter((paper) => {
         if (key === "domain") return paper.topic_id === value;
         if (key === "year") return paper.year === value;
-        if (key === "artifact") return paper.artifact_label === value;
+        if (key === "artifact") return artifactLabels(paper).includes(value);
         if (key === "venue") return venueType(paper) === value;
         return false;
       }).length;
@@ -944,7 +944,7 @@
         if (!matchesRankings(paper, state.rankings)) return false;
         if (state.domains.size && !state.domains.has(paper.topic_id)) return false;
         if (state.years.size && !state.years.has(paper.year)) return false;
-        if (state.artifacts.size && !state.artifacts.has(paper.artifact_label)) return false;
+        if (state.artifacts.size && !artifactLabels(paper).some(label => state.artifacts.has(label))) return false;
         if (state.venues.size && !state.venues.has(venueType(paper))) return false;
         return true;
       });
@@ -958,14 +958,29 @@
       return copy.sort((a, b) => a.title.localeCompare(b.title));
     }
 
+    function paperArtifacts(paper) {
+      if (paper.artifacts) return paper.artifacts;
+      return paper.artifact_url ? [{label: paper.artifact_label, url: paper.artifact_url}] : [];
+    }
+
+    function artifactLabels(paper) {
+      const links = paperArtifacts(paper);
+      return links.length ? links.map(link => link.label) : ["N/A"];
+    }
+
     function artifactMarkup(paper) {
-      if (!paper.artifact_url) return "";
-      const label = paper.artifact_label;
-      return `<a href="${escapeHtml(paper.artifact_url)}" class="badge badge-artifact ${label.toLowerCase()}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${escapeHtml(label)}
+      const links = paperArtifacts(paper).map(({label, url}) =>
+        `<a href="${escapeHtml(url)}" class="badge badge-artifact ${escapeHtml(label.toLowerCase())}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${escapeHtml(label)}
           <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
             <path d="M7 17 17 7"></path><path d="M8 7h9v9"></path>
           </svg>
-        </a>`;
+        </a>`);
+      for (const {label, url} of paper.artifact_notes || []) {
+        links.push(url
+          ? `<a class="badge" href="${escapeHtml(url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${escapeHtml(label)}</a>`
+          : `<span class="badge">${escapeHtml(label)}</span>`);
+      }
+      return links.join(" ");
     }
 
     function renderActiveFilters() {

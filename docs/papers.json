@@ -1,7 +1,7 @@
 {
   "meta": {
     "total": 727,
-    "generated_at": "2026-12-25T17:37:00Z",
+    "generated_at": "2026-12-25T17:49:06Z",
     "ranking_editions": {
       "ccf": "2026",
       "cas": "2025",
@@ -3536,6 +3536,12 @@
       "import_order": 81,
       "artifact_label": "N/A",
       "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "TBD",
+          "url": null
+        }
+      ],
       "topic_id": "autonomous-driving-drone__3d-object-detection-classification",
       "summary": "Addresses the sparsity of 4-D radar point clouds and the representation degradation of vision data in challenging IoV environments by proposing the SDCM framework.  It features a Simulated Densifying (SimDen) module that uses 3-D Kernel Density Estimation and Gaussian simulation to densify radar points, a Radar Compensatory Mapping (RCM) module to mitigate visual degradation, and a Mamba Modeling Interactive Fusion (MMIF) module to reduce cross-modal heterogeneity. This approach achieves state-of-the-art performance with fewer parameters and faster inference on the VoD, TJ4DRadSet, and Astyx HiRes 2019 datasets.",
       "venue_id": "preprint:arxiv",
@@ -7255,6 +7261,12 @@
       "import_order": 171,
       "artifact_label": "N/A",
       "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "TBD",
+          "url": null
+        }
+      ],
       "topic_id": "autonomous-driving-drone__simultaneous-localization-and-mapping-slam",
       "summary": "Overcomes the low spatial resolution of single static radar by exploiting multipath reflections through a bi-angular enhancement technique and applying a hierarchical diffusion framework to achieve accurate indoor layout reconstruction and object detection.",
       "venue_id": "preprint:arxiv",
@@ -10282,8 +10294,8 @@
       "publication": "IJCNN (WCCI, Maastricht)",
       "year": 2026,
       "import_order": 252,
-      "artifact_label": "N/A",
-      "artifact_url": null,
+      "artifact_label": "Code",
+      "artifact_url": "https://github.com/jonasmueler/RadProPoser",
       "topic_id": "human-sensing-healthcare__pose-estimation-skeletal-tracking-human-motion",
       "summary": "Presents an end-to-end probabilistic framework using variational encoder-decoder with spectral attention for 3D human pose estimation from raw radar tensor data, achieving 6.425cm MPJPE with per-joint uncertainty calibration.",
       "venue_id": "conference:ijcnn-wcci-maastricht",
@@ -18319,7 +18331,17 @@
       "year": 2025,
       "import_order": 400,
       "artifact_label": "Code",
-      "artifact_url": "https://zenodo.org/records/16936465 || https://github.com/Radar-Uniwa/FMCW-Radar-Based-Berthing-System",
+      "artifact_url": "https://github.com/Radar-Uniwa/FMCW-Radar-Based-Berthing-System",
+      "artifacts": [
+        {
+          "label": "Dataset",
+          "url": "https://zenodo.org/records/16936465"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Radar-Uniwa/FMCW-Radar-Based-Berthing-System"
+        }
+      ],
       "topic_id": "other-areas",
       "summary": "Addresses the lack of public data for autonomous ship berthing by introducing a large-scale radar and video dataset (R-BAD) and a corresponding onboard system to enable the development of all-weather docking solutions.",
       "venue_id": "journal:electronics",
@@ -19442,7 +19464,17 @@
       "year": 2026,
       "import_order": 414,
       "artifact_label": "Code",
-      "artifact_url": "https://doi.org/10.13026/46hn-6b25 || https://github.com/dc-olst-dataset/olst-mocap-forceplate-radar",
+      "artifact_url": "https://github.com/dc-olst-dataset/olst-mocap-forceplate-radar",
+      "artifacts": [
+        {
+          "label": "Dataset",
+          "url": "https://doi.org/10.13026/46hn-6b25"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/dc-olst-dataset/olst-mocap-forceplate-radar"
+        }
+      ],
       "topic_id": "human-sensing-healthcare__occupancy-presence-fall-detection",
       "summary": "Releases a synchronized one-legged-stand dataset with motion capture, force plates, 24 GHz FMCW radar, and event labels to support balance analysis and fall-risk assessment.",
       "venue_id": "journal:scientific-data",
@@ -20643,7 +20675,17 @@
       "year": 2026,
       "import_order": 434,
       "artifact_label": "Code",
-      "artifact_url": "https://doi.org/10.21227/wq68-sv85 || https://github.com/Rc-W024/VS_DATASET",
+      "artifact_url": "https://github.com/Rc-W024/VS_DATASET",
+      "artifacts": [
+        {
+          "label": "Dataset",
+          "url": "https://doi.org/10.21227/wq68-sv85"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Rc-W024/VS_DATASET"
+        }
+      ],
       "topic_id": "human-sensing-healthcare__vital-signs-biometric-identification",
       "summary": "Releases a 120 GHz FMCW radar vital-sign dataset with synchronized ECG, respiration, pulse waveform, and blood-pressure references from 24 subjects to support biomedical radar signal-processing research.",
       "venue_id": "journal:scientific-data",
@@ -25960,8 +26002,8 @@
       "publication": "IEEE Transactions on Aerospace and Electronic Systems",
       "year": 2026,
       "import_order": 569,
-      "artifact_label": "N/A",
-      "artifact_url": null,
+      "artifact_label": "Code",
+      "artifact_url": "https://github.com/thetuantrinh/Hand-Gesture-Recognition.git",
       "topic_id": "human-sensing-healthcare__gesture-recognition-hand-tracking",
       "summary": "Proposes complex-valued (2+1)D CNN that directly learns spatio-temporal features from raw time-domain FMCW signals, eliminating FFT preprocessing for 4x-86x faster real-time gesture recognition on edge devices.",
       "venue_id": "journal:ieee-transactions-on-aerospace-and-electronic-systems",
@@ -31826,8 +31868,14 @@
       "publication": "IEEE/SICE International Symposium on System Integration (SII)",
       "year": 2027,
       "import_order": 671,
-      "artifact_label": "Code",
-      "artifact_url": "https://github.com/chr-is-tof/DRaGAN",
+      "artifact_label": "N/A",
+      "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "Code (coming soon)",
+          "url": "https://github.com/chr-is-tof/DRaGAN"
+        }
+      ],
       "topic_id": "autonomous-driving-drone__3d-object-detection-classification",
       "summary": "Encodes automotive point clouds from multiple radars with dynamic graph attention to model cross-sensor relationships for downstream 3D object detection.",
       "venue_id": null,
@@ -31843,8 +31891,14 @@
       "publication": "ACM MM",
       "year": 2026,
       "import_order": 672,
-      "artifact_label": "Code",
-      "artifact_url": "https://github.com/fancj2017/ElevC2F",
+      "artifact_label": "N/A",
+      "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "Code (empty repository)",
+          "url": "https://github.com/fancj2017/ElevC2F"
+        }
+      ],
       "topic_id": "autonomous-driving-drone__3d-object-detection-classification",
       "summary": "Uses elevation-aware coarse-to-fine feature fusion to address sparse radar points in 4D radar–camera 3D object detection and improve multimodal alignment.",
       "venue_id": "conference:acm-mm",
@@ -31979,8 +32033,14 @@
       "publication": "arXiv",
       "year": 2026,
       "import_order": 680,
-      "artifact_label": "Code",
-      "artifact_url": "https://github.com/Wangzhaoze/aurasim",
+      "artifact_label": "N/A",
+      "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "Code (not released)",
+          "url": "https://github.com/Wangzhaoze/aurasim"
+        }
+      ],
       "topic_id": "radar-foundational-technologies__data-synthesis-enhancement-simulation",
       "summary": "Uses ray tracing and coherent signal synthesis to simulate raw automotive FMCW radar measurements in dynamic scenarios for controlled sensing evaluation.",
       "venue_id": "preprint:arxiv",
@@ -32948,8 +33008,14 @@
       "publication": "arXiv",
       "year": 2026,
       "import_order": 702,
-      "artifact_label": "Code",
-      "artifact_url": "https://anonymous.4open.science/r/xxxx",
+      "artifact_label": "N/A",
+      "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "Code (anonymous placeholder)",
+          "url": null
+        }
+      ],
       "topic_id": "autonomous-driving-drone__sensor-fusion-techniques",
       "summary": "Calibrates radar, event-camera, and inertial streams by aligning velocity measurements relative to reference motion and estimating both temporal and spatial offsets.",
       "venue_id": "preprint:arxiv",
@@ -33341,8 +33407,14 @@
       "publication": "Sensors",
       "year": 2026,
       "import_order": 714,
-      "artifact_label": "Code",
-      "artifact_url": "https://github.com/nneshov/BMPD",
+      "artifact_label": "N/A",
+      "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "Code (404)",
+          "url": "https://github.com/nneshov/BMPD"
+        }
+      ],
       "topic_id": "human-sensing-healthcare__gesture-recognition-hand-tracking",
       "summary": "Decomposes per-beam motion in polar form to recognize gestures from millimeter-wave measurements across users who were not seen during training.",
       "venue_id": "journal:sensors",
