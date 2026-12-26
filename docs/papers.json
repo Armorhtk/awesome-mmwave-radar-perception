@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total": 753,
-    "generated_at": "2026-12-26T17:04:15Z",
+    "total": 749,
+    "generated_at": "2026-12-26T18:09:47Z",
     "ranking_editions": {
       "ccf": "2026",
       "cas": "2025",
@@ -5685,13 +5685,14 @@
       "id": "url:openaccess-thecvf-com-content-iccv2025-html-wang-s3e-self-supervised-state-estimation-for-radar-inertial-system-iccv-2025-paper-html",
       "title": "S3E: Self-Supervised State Estimation for Radar-Inertial System",
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_S3E_Self-Supervised_State_Estimation_for_Radar-Inertial_System_ICCV_2025_paper.html",
+      "preprint_url": "https://arxiv.org/abs/2509.25984",
       "publication": "ICCV",
       "year": 2025,
       "import_order": 135,
-      "artifact_label": "Code",
-      "artifact_url": "https://github.com/wsp666/S3E",
+      "artifact_label": "N/A",
+      "artifact_url": null,
       "topic_id": "autonomous-driving-drone__radar-odometry-ego-motion-estimation",
-      "summary": "Bypasses sparse point clouds by using richer radar spectra and fuses inertial data in a self-supervised manner, employing a novel cross-fusion technique to overcome poor angular resolution.",
+      "summary": "Estimates ego-motion without ground-truth poses by combining radar spectra with inertial measurements to resolve subtle rotations despite limited angular resolution.",
       "venue_id": "conference:iccv",
       "venue_short_name": "ICCV",
       "venue_type": "conference",
@@ -7355,23 +7356,6 @@
       }
     },
     {
-      "id": "arxiv:2509.25984",
-      "title": "S^3E: Self-Supervised State Estimation for Radar-Inertial System",
-      "url": "https://arxiv.org/abs/2509.25984",
-      "publication": "arXiv",
-      "year": 2025,
-      "import_order": 173,
-      "artifact_label": "N/A",
-      "artifact_url": null,
-      "topic_id": "autonomous-driving-drone__simultaneous-localization-and-mapping-slam",
-      "summary": "Achieves self-supervised radar-inertial state estimation by learning motion patterns from unlabeled data to reduce dependency on ground truth annotations.",
-      "venue_id": "preprint:arxiv",
-      "venue_short_name": "arXiv",
-      "venue_type": "preprint",
-      "venue_track": "preprint",
-      "rankings": {}
-    },
-    {
       "id": "arxiv:2508.15653",
       "title": "MapKD: Unlocking Prior Knowledge with Cross-Modal Distillation for Efficient Online HD Map Construction",
       "url": "https://arxiv.org/abs/2508.15653",
@@ -7522,13 +7506,24 @@
       "id": "url:ieeexplore-ieee-org-abstract-document-10731871",
       "title": "A Deep Automotive Radar Detector Using the RaDelft Dataset",
       "url": "https://ieeexplore.ieee.org/abstract/document/10731871",
+      "preprint_url": "https://arxiv.org/abs/2406.04723",
       "publication": "IEEE Transactions on Radar Systems",
       "year": 2024,
       "import_order": 179,
-      "artifact_label": "Dataset",
+      "artifact_label": "Code",
       "artifact_url": "https://github.com/RaDelft/RaDelft-Dataset",
-      "topic_id": "autonomous-driving-drone__simultaneous-localization-and-mapping-slam",
-      "summary": "Uses synchronized lidar data as ground truth to train a neural network that generates shape-preserving, lidar-like point clouds from only radar data.",
+      "artifacts": [
+        {
+          "label": "Code",
+          "url": "https://github.com/RaDelft/RaDelft-Dataset"
+        },
+        {
+          "label": "Dataset (application)",
+          "url": "https://doi.org/10.4121/4e277430-e562-4a7a-adfe-30b58d9a5f0a"
+        }
+      ],
+      "topic_id": "autonomous-driving-drone__point-cloud-processing",
+      "summary": "Uses synchronized lidar as training supervision to generate shape-preserving point clouds from automotive radar alone on the RaDelft dataset.",
       "venue_id": "journal:ieee-transactions-on-radar-systems",
       "venue_short_name": "IEEE TRS",
       "venue_type": "journal",
@@ -8685,23 +8680,6 @@
           "source_journal": "IEEE Communications Surveys and Tutorials"
         }
       }
-    },
-    {
-      "id": "arxiv:2406.04723",
-      "title": "A Deep Automotive Radar Detector using the RaDelft Dataset",
-      "url": "https://arxiv.org/abs/2406.04723",
-      "publication": "arXiv",
-      "year": 2024,
-      "import_order": 208,
-      "artifact_label": "Code",
-      "artifact_url": "https://github.com/RaDelft/RaDelft-Dataset",
-      "topic_id": "autonomous-driving-drone__sensor-fusion-techniques",
-      "summary": "Uses synchronized lidar data as ground truth to train a neural network that generates shape-preserving, lidar-like point clouds from only radar data.",
-      "venue_id": "preprint:arxiv",
-      "venue_short_name": "arXiv",
-      "venue_type": "preprint",
-      "venue_track": "preprint",
-      "rankings": {}
     },
     {
       "id": "arxiv:2410.00736",
@@ -21910,21 +21888,40 @@
       "rankings": {}
     },
     {
-      "id": "arxiv:2604.10183",
+      "id": "doi:10.1145/3795866.3796683",
       "title": "RF-LEGO: Modularized Signal Processing-Deep Learning Co-Design for RF Sensing via Deep Unrolling",
-      "url": "https://arxiv.org/abs/2604.10183",
-      "publication": "arXiv",
+      "url": "https://doi.org/10.1145/3795866.3796683",
+      "preprint_url": "https://arxiv.org/abs/2604.10183",
+      "publication": "MobiCom",
       "year": 2026,
       "import_order": 467,
       "artifact_label": "Code",
       "artifact_url": "https://github.com/aiot-lab/RF-LEGO",
       "topic_id": "radar-foundational-technologies__signal-processing-parameter-estimation",
-      "summary": "Co-designs modular signal-processing and deep-learning blocks for RF sensing via deep unrolling.",
-      "venue_id": "preprint:arxiv",
-      "venue_short_name": "arXiv",
-      "venue_type": "preprint",
-      "venue_track": "preprint",
-      "rankings": {}
+      "summary": "Turns frequency transforms, angle estimation and signal detection into reusable trainable modules by unrolling signal processing algorithms for RF sensing.",
+      "venue_id": "conference:mobicom",
+      "venue_short_name": "MobiCom",
+      "venue_type": "conference",
+      "venue_track": "main",
+      "rankings": {
+        "ccf": {
+          "value": "A",
+          "categories": [
+            {
+              "category": "计算机网络",
+              "rank": "A"
+            }
+          ],
+          "subject_categories": [],
+          "top": "",
+          "indexing": "",
+          "edition": "2026",
+          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/CCF2026-UTF8.csv",
+          "source_sha256": "0104e5431fbf522ca0511a93a6169723831ec7515a9d5efe0f7df415f5157ed8",
+          "source_name": "ShowJCR",
+          "source_journal": "ACM International Conference on Mobile Computing and Networking"
+        }
+      }
     },
     {
       "id": "doi:10.1145/3772318.3790631",
@@ -23146,23 +23143,6 @@
       "rankings": {}
     },
     {
-      "id": "url:ui-adsabs-harvard-edu-abs-2026arxiv260410183j-abstract",
-      "title": "RF-LEGO: Modularized Signal Processing-Deep Learning Co-Design for RF Sensing via Deep Unrolling",
-      "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260410183J/abstract",
-      "publication": "arXiv",
-      "year": 2026,
-      "import_order": 502,
-      "artifact_label": "Code",
-      "artifact_url": "https://github.com/aiot-lab/RF-LEGO",
-      "topic_id": "autonomous-driving-drone__sensor-fusion-techniques",
-      "summary": "Wireless sensing, traditionally relying on signal processing (SP) techniques, has recently shifted toward data-driven deep learning (DL) to achieve performance breakthroughs.",
-      "venue_id": "preprint:arxiv",
-      "venue_short_name": "arXiv",
-      "venue_type": "preprint",
-      "venue_track": "preprint",
-      "rankings": {}
-    },
-    {
       "id": "arxiv:2604.22827",
       "title": "DGHMesh: A Large-scale Dual-radar mmWave Dataset and Generalization-focused Benchmark for Human Mesh Reconstruction",
       "url": "https://arxiv.org/abs/2604.22827",
@@ -24323,21 +24303,40 @@
       "rankings": {}
     },
     {
-      "id": "arxiv:2605.09983",
+      "id": "url:proceedings-mlr-press-v306-liao26e-html",
       "title": "Frequency Matching in Spiking Neural Networks for mmWave Sensing",
-      "url": "https://arxiv.org/abs/2605.09983",
+      "url": "https://proceedings.mlr.press/v306/liao26e.html",
+      "preprint_url": "https://arxiv.org/abs/2605.09983",
       "publication": "ICML",
       "year": 2026,
       "import_order": 525,
-      "artifact_label": "N/A",
-      "artifact_url": null,
+      "artifact_label": "Code",
+      "artifact_url": "https://github.com/yudi-mars/Soul",
       "topic_id": "radar-foundational-technologies__foundational-models-representation-learning-about-radar-signals",
-      "summary": "Improves efficient mmWave sensing by matching spiking neural network dynamics to signal frequency structure for better accuracy and lower energy use.",
+      "summary": "Matches the membrane decay of spiking neurons to the discriminative frequency band of mmWave signals to improve accuracy and reduce estimated energy use.",
       "venue_id": "conference:icml",
       "venue_short_name": "ICML",
       "venue_type": "conference",
-      "venue_track": "unknown",
-      "rankings": {}
+      "venue_track": "main",
+      "rankings": {
+        "ccf": {
+          "value": "A",
+          "categories": [
+            {
+              "category": "人工智能",
+              "rank": "A"
+            }
+          ],
+          "subject_categories": [],
+          "top": "",
+          "indexing": "",
+          "edition": "2026",
+          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/CCF2026-UTF8.csv",
+          "source_sha256": "0104e5431fbf522ca0511a93a6169723831ec7515a9d5efe0f7df415f5157ed8",
+          "source_name": "ShowJCR",
+          "source_journal": "International Conference on Machine Learning"
+        }
+      }
     },
     {
       "id": "arxiv:2605.08663",
@@ -26556,23 +26555,6 @@
       "venue_id": "conference:the-proceedings-of-the-international-conference-on-automation-and-computing-icac",
       "venue_short_name": "the Proceedings of the International Conference on Automation and Computing (ICAC )",
       "venue_type": "conference",
-      "venue_track": "unknown",
-      "rankings": {}
-    },
-    {
-      "id": "url:openreview-net-forumid-kogsgq2mfc",
-      "title": "Frequency Matching in Spiking Neural Networks for mmWave Sensing",
-      "url": "https://openreview.net/forum?id=kOgsGq2mfC",
-      "publication": "openreview.net",
-      "year": 2026,
-      "import_order": 578,
-      "artifact_label": "N/A",
-      "artifact_url": null,
-      "topic_id": "autonomous-driving-drone__sensor-fusion-techniques",
-      "summary": "Addresses Frequency Matching in Spiking Neural Networks for mmWave Sensing for mmWave radar perception.",
-      "venue_id": "unknown:openreview-net",
-      "venue_short_name": "openreview.net",
-      "venue_type": "unknown",
       "venue_track": "unknown",
       "rankings": {}
     },
