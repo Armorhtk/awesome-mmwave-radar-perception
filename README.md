@@ -18,7 +18,7 @@ Author: Armor
 
 Contact: htkstudy@163.com
 
-Last Updated: **26 December 2026**
+Last Updated: **27 December 2026**
 
 ## Inclusion Criteria
 
@@ -54,6 +54,10 @@ This list is curated based on the following standards, in order of priority:
         </thead>
         <tbody>
           <tr>
+            <td><a href="docs/updates/2026-12-27.md">Dec 27, 2026</a></td>
+            <td align="center">+11</td>
+          </tr>
+          <tr>
             <td><a href="docs/updates/2026-12-26.md">Dec 26, 2026</a></td>
             <td align="center">+18</td>
           </tr>
@@ -76,10 +80,6 @@ This list is curated based on the following standards, in order of priority:
           <tr>
             <td><a href="docs/updates/2026-08-31.md">Aug 31, 2026</a></td>
             <td align="center">+6</td>
-          </tr>
-          <tr>
-            <td><a href="docs/updates/2026-08-30.md">Aug 30, 2026</a></td>
-            <td align="center">+3</td>
           </tr>
         </tbody>
       </table>
@@ -146,6 +146,7 @@ This list is curated based on the following standards, in order of priority:
 
 | Title | Code | Publication | Date | Summary |
 | :--- | :---: | :---: | :---: | :--- |
+| [mmGhost: Geometry-Guided Statistical Inference for Ghost Suppression and Reflector Mapping via Collaborative mmWave Radar](https://arxiv.org/abs/2612.32015) | N/A | arXiv | 2026 | Uses geometric constraints and statistical inference across stationary mmWave radars to suppress multipath ghosts while estimating moving target states and mapping reflectors. |
 | [AutoRSP: An AI Agent for Radar Sensing Pipeline Design](https://arxiv.org/abs/2611.34754) | [Code release planned](https://arxiv.org/abs/2611.34754) | arXiv | 2026 | Divides radar sensing pipeline design among specialized agents that test hardware and processing choices using radio simulations, sensor emulation and device feedback. |
 | [Direction of Arrival Estimation for Coherently Distributed Sources With One-Bit Measurements](https://ieeexplore.ieee.org/abstract/document/11732093/) | N/A | IEEE Transactions on Instrumentation and Measurement | 2026 | Studies direction-of-arrival estimation for coherently distributed sources under one-bit measurement constraints, targeting angular inference with low-resolution array acquisition. |
 | [Diffraction, Occlusion, and Flows: Exploiting Wireless Propagation Phenomena for Environmental Inference](https://escholarship.org/uc/item/6vz685tv) | N/A | Doctoral dissertation, University of California | 2026 | Studies how diffraction, occlusion, and flow-induced changes in wireless propagation reveal information about surrounding environments and the processes occurring within them. |
@@ -189,6 +190,7 @@ This list is curated based on the following standards, in order of priority:
 
 | Title | Code | Publication | Date | Summary |
 | :--- | :---: | :---: | :---: | :--- |
+| [Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures](https://arxiv.org/abs/2612.37699) | N/A | arXiv | 2026 | Reconstructs 3D scene geometry and synthesizes novel views by applying panoramic point splatting to measurements from a rotating mmWave radar aperture. |
 | [CoDISAR: A Composable Disaggregated Infrastructure for SAR Backprojection](https://www.computer.org/csdl/proceedings-article/sc-w/2026/122100a727/2lkuEqxOkec) | N/A | SC26 Workshops (RESDIS) | 2026 | Builds a composable, disaggregated infrastructure for SAR backprojection to study the effects of data movement and compute organization on imaging workloads. |
 | [Backprojecting Gradients: Differentiable SAR Imaging for UAV Autofocus](https://ieeexplore.ieee.org/abstract/document/11747433/) | N/A | European Radar Conference (EuRAD) | 2026 | Differentiates through SAR backprojection and uses image focus gradients to correct trajectory errors for synthetic-aperture images acquired from moving UAV platforms. |
 | [Neural Surface and Reflectance Modelling from 3D Radar Data](https://ieeexplore.ieee.org/abstract/document/11776705/) | N/A | IROS | 2026 | Fits a neural representation of surfaces and reflectance to 3D radar measurements to reconstruct both scene geometry and radar response. |
@@ -296,6 +298,7 @@ This list is curated based on the following standards, in order of priority:
 
 | Title | Code | Publication | Date | Summary |
 | :--- | :---: | :---: | :---: | :--- |
+| [CRISP: A Camera-Radar Dataset for Indoor 3D Perception](https://openaccess.thecvf.com/content/WACV2027/papers/Devero-Belfon_CRISP_A_Camera-Radar_Dataset_for_Indoor_3D_Perception_WACV_2027_paper.pdf) | [Dataset](https://huggingface.co/datasets/ConvergentSystems/CRISP) | WACV | 2027 | Provides 59,908 synchronized frames of camera images, depth maps and measurements from two mmWave radars for studying indoor 3D perception. |
 | [RADNet: Cross-Session Radar Obstacle Classification for Assistive Navigation](https://ieeexplore.ieee.org/abstract/document/11840197) | [Dataset unverified](https://ieeexplore.ieee.org/abstract/document/11840197) | IEEE Sensors Journal | 2026 | Combines range–time, range–angle and micro-Doppler features to classify eight types of obstacles for assistive navigation, testing on separate recording sessions. |
 | [Path-Aware Fusion of Infrastructure RF Sensing and Robot Perception in a Live Robotic Digital Twin](https://arxiv.org/abs/2611.27497) | N/A | arXiv | 2026 | Combines path-aware infrastructure RF sensing and onboard perception in a live robotic digital twin to incorporate observations beyond the robot’s current sensor view. |
 | [Doppler-aided Position-Velocity Tracking of Hidden Objects using mmWave Radar](https://arxiv.org/abs/2610.34085) | N/A | arXiv | 2026 | Uses Doppler information in millimeter-wave radar measurements to estimate the position and velocity of hidden objects for indoor robotic perception. |
@@ -316,6 +319,10 @@ This list is curated based on the following standards, in order of priority:
 | :--- | :---: | :---: | :---: | :--- |
 | [LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR-RADAR 3D Detection](https://arxiv.org/abs/2612.21097) | [Code release planned](https://github.com/wooseong97/LiRA-Merge) | AAAI | 2027 | Adjusts the contributions of LiDAR and radar at test time by merging modality-specific model updates to handle adverse weather and sensor failures. |
 | [DRaGAN: Dynamic Graph Attention Network for Multi-Radar Point Cloud Encoding in Automotive Radar Perception](https://arxiv.org/abs/2611.21162) | [Code (coming soon)](https://github.com/chr-is-tof/DRaGAN) | IEEE/SICE International Symposium on System Integration (SII) | 2027 | Encodes automotive point clouds from multiple radars with dynamic graph attention to model cross-sensor relationships for downstream 3D object detection. |
+| [Foveated Radar-Camera Fusion for Long-Range Object Detection](https://arxiv.org/abs/2612.31747) | N/A | arXiv | 2026 | FoRC uses radar measurements to focus visual processing on selected image regions for detecting distant objects with a camera. |
+| [PART++: A Physics-Aware Spatiotemporal Radar Transformer for Class-Agnostic Moving-Object Detection](https://arxiv.org/abs/2612.31450) | N/A | arXiv | 2026 | Extends PART with spatiotemporal motion refinement to detect moving objects in sparse radar returns without requiring a predefined list of object classes. |
+| [Learning Structured Angle-Aware Representations for Radar Object Detection](https://bmvc2026.bmva.org/proceedings/papers/paper_00800/) | [Code](https://github.com/DensoITLab/A2RadNet) | BMVC | 2026 | A2RadNet learns a structured representation of angle from complex range–Doppler maps to help radar detectors distinguish objects at different bearings. |
+| [Comparative Study of Camera-Radar Fusion Methods for Vehicle Detection Using YOLO26s](https://doi.org/10.4271/2026-36-0475) | [Code](https://github.com/amelduf/sensor-fusion_YOLO26s) | SAE Brasil Congress | 2026 | Compares camera and radar fusion strategies for vehicle detection with YOLO26s, including a model that uses radar features to guide spatial attention at multiple scales. |
 | [mmMamba: State-Space Models for 4D mmWave Radar Multi-task Perception in Open Urban Environments](https://openreview.net/forum?id=yDHjtvn3Bf) | [Code](https://github.com/GG-Bond2023/mmMamba) | ACML | 2026 | Combines Fourier transforms with state-space models that process each radar dimension separately to detect vehicles and segment free space from raw ADC samples. |
 | [VLRFusion: Velocity-Aware Multi-Level Fusion of LiDAR and 4D Radar for 3D Object Detection](https://dl.acm.org/doi/abs/10.1145/3767308.3834950) | N/A | ACM MM | 2026 | Fuses LiDAR and 4D radar at multiple feature levels using velocity information to improve the representation of objects for three-dimensional detection. |
 | [DopFusion: Doppler-Aware 4D Radar–Camera Fusion for Joint 3D Object Detection, Radial Velocity, and Motion-State Estimation](https://ieeexplore.ieee.org/abstract/document/11806600/) | N/A | IEEE Access | 2026 | Fuses 4D radar and camera observations with point- and object-level Doppler evidence to jointly detect 3D objects, estimate radial velocity, and infer motion state. |
@@ -744,6 +751,7 @@ This list is curated based on the following standards, in order of priority:
 
 | Title | Code | Publication | Date | Summary |
 | :--- | :---: | :---: | :---: | :--- |
+| [Knowledge Distillation from a Vision Teacher to mmWave Radar Point Clouds for Real-Time Edge Human Detection](https://doi.org/10.21203/rs.3.rs-11824959/v1) | N/A | Research Square | 2026 | Trains lightweight regressors on bounding boxes from a vision teacher to detect people from sparse mmWave radar point clouds in real time on edge CPUs. |
 | [Segmentation-based detector for mm-wave radar human detection](https://ieeexplore.ieee.org/abstract/document/11747369/) | N/A | European Radar Conference (EuRAD) | 2026 | Uses segmentation across angle, Doppler, and other radar features to improve indoor human detection in cluttered scenes with multiple targets. |
 | [Limited-Data Radar–Audio Fusion for Room-Level Intrusion Detection: Multi-Level Performance Evaluation and Cross-Environment Validation](https://www.mdpi.com/1424-8220/26/21/7095) | [Dataset](https://github.com/vladueduared/Radar-Audio-Intrusion-Dataset) | Sensors | 2026 | Evaluates radar–audio fusion for room-level intrusion alarms from limited training data and measures how detection performance transfers between indoor environments. |
 | [mmFallBbox: An Effective and Efficient Fall Detection Framework with a Comprehensive Benchmark](https://ieeexplore.ieee.org/document/11614895) | [Code](https://github.com/xuanmeikawaii/benchmarking-approaches-of-mmFallBbox-) | IEEE Transactions on Radar Systems | 2026 | mmFallBbox detects normal and slow-onset falls by tracking the temporal dynamics of 3D human bounding boxes from FMCW mmWave radar measurements. |
@@ -772,6 +780,9 @@ This list is curated based on the following standards, in order of priority:
 | Title | Code | Publication | Date | Summary |
 | :--- | :---: | :---: | :---: | :--- |
 | [RadPose: ISAC-based RF 3D Human Pose Estimation](https://arxiv.org/abs/2611.01400) | [Code](https://github.com/Geo-Chou/RadPose) | WACV | 2027 | Estimates 3D human pose from RF measurements in an integrated sensing and communications setup and provides associated data and source code. |
+| [RaSelect: Reinforcement-Learned View Selection for Multi-View Radar Human Pose Estimation](https://bmvc2026.bmva.org/proceedings/papers/paper_00453/) | N/A | BMVC | 2026 | Uses reinforcement learning to select complementary radar views for human pose estimation and evaluates the policy across 33 simulated viewpoints. |
+| [Part-Evidence Memory: Causal and Attributable Temporal Accumulation for mmWave Radar Human Mesh Recovery](https://arxiv.org/abs/2612.32579) | [Code](https://github.com/rtb-1005/Part-Evidence-Memory) | arXiv | 2026 | Recovers human meshes from mmWave radar by updating each body part’s memory separately and tracing how observations from earlier frames contribute to the reconstruction. |
+| [Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars](https://arxiv.org/abs/2612.28641) | N/A | arXiv | 2026 | mmGeoFuse combines observations from distributed low-power mmWave radars to estimate 3D human poses across different locations in the sensing area. |
 | [Toward Robust mmWave-Based Through-Wall Human Pose Reconstruction via Signal Attenuation Compensation and Limb Point Refinement](https://openaccess.thecvf.com/content/ACCV2026/html/Nakajima_Toward_Robust_mmWave-Based_Through-Wall_Human_Pose_Reconstruction_via_Signal_Attenuation_ACCV_2026_paper.html) | [Code release planned](https://yokonk.github.io/through-wall-mmWavehpe/) | ACCV | 2026 | Compensates for signal attenuation through walls and refines sparse radar returns from limbs to reconstruct human poses behind obstacles. |
 | [Doppler Prompting for Stable mmWave-based Human Pose Estimation](https://arxiv.org/abs/2605.13233) | [Code](https://github.com/DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation) | ICML | 2026 | Turns Doppler signatures into confidence-aware motion prompts and screens out non-human motion before pose estimation, improving accuracy and temporal stability across three datasets. |
 | [Why Learn What Physics Already Knows? Realizing Agile mmWave-based Human Pose Estimation via Physics-Guided Preprocessing](https://doi.org/10.1109/ICME66108.2026.11790633) [arXiv](https://arxiv.org/abs/2603.08236) | [Code](https://github.com/DandongExpress/Agile-MmWave-Hpe) | ICME | 2026 | Replaces learned preprocessing with physics-guided modules and a lightweight MLP, using 55.7-88.9% fewer parameters than existing mmWave baselines and running in real time on a Raspberry Pi. |
@@ -795,7 +806,7 @@ This list is curated based on the following standards, in order of priority:
 | [Sensing Life in Stillness: Unified Dynamic and Static Human Mesh Reconstruction with mmWave Radar](https://dl.acm.org/doi/10.1145/3790117) | [Code](https://github.com/leenchen0/mmRehab) | Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies | 2026 | Addresses dynamic and static human mesh reconstruction for rehabilitation by combining micro-motion feature extraction and geometry-aware knowledge transfer with mmWave radar. |
 | [WiCompass: Oracle-driven Data Scaling for mmWave Human Pose Estimation](https://arxiv.org/abs/2602.18726) | [Code](https://github.com/Galaxywalk/WiCompass) | MobiCom | 2026 | Improves out-of-distribution mmWave human pose estimation by introducing WiCompass, a coverage-aware data collection framework that builds a universal pose-space oracle from large-scale motion-capture corpora and prioritizes underrepresented motions for more efficient and robust data scaling. |
 | [A Global-Local Network for Human Pose Estimation with Completed mmWave Radar Point Clouds](https://ieeexplore.ieee.org/abstract/document/11346896) | [Code](https://github.com/kakashi0926/HPE-based-on-mmWave-RPCs) | IEEE Sensors Journal | 2026 | Addresses the sparsity and incompleteness of mmWave radar point clouds in human pose estimation by proposing a Global-Local Network. This two-stage framework first employs a Point Cloud Completion (PCC) network with semi-synthetic supervision to densify the data, and then utilizes a dual-branch architecture to fuse global structural context from the completed clouds with local fine-grained details (velocity, intensity) from the original sparse points. |
-| [RadProPoser: Probabilistic Radar Tensor Human Pose Estimation That Knows Its Limits](https://arxiv.org/abs/2508.03578) | [GitHub](https://github.com/jonasmueler/RadProPoser) | IJCNN (WCCI, Maastricht) | 2026 | Presents an end-to-end probabilistic framework using variational encoder-decoder with spectral attention for 3D human pose estimation from raw radar tensor data, achieving 6.425cm MPJPE with per-joint uncertainty calibration. |
+| [RadProPoser: Probabilistic Radar Tensor Human Pose Estimation That Knows Its Limits](https://arxiv.org/abs/2508.03578) | [GitHub](https://github.com/jonasmueler/RadProPoser_IJCNN) | IJCNN (WCCI, Maastricht) | 2026 | Presents an end-to-end probabilistic framework using variational encoder-decoder with spectral attention for 3D human pose estimation from raw radar tensor data, achieving 6.425cm MPJPE with per-joint uncertainty calibration. |
 | [Few-shot Human Motion Recognition through Multi-Aspect mmWave FMCW Radar Data](https://arxiv.org/abs/2501.11028) | [Code](https://github.com/MountainChenCad/channel-DN4) | arXiv | 2025 | Improves radar-inertial odometry for drone navigation in GNSS-denied environments by incorporating a barometer and using a robust m-estimator to more adaptively handle sensor outliers than binary filters. |
 | [RAPTR: Radar-based 3D Pose Estimation using Transformer](https://openreview.net/forum?id=4pUumnQxDG) | [Code](https://github.com/merlresearch/radar-pose-transformer) | NeurIPS | 2025 | Overcomes the high cost of 3D labels by proposing a Transformer model that uses weak supervision (2D keypoints and 3D BBoxes) and a two-stage decoder with pseudo-3D deformable attention for pose estimation. |
 | [Vomee: A Multimodal Sensing Platform for Video, Audio, mmWave and Skeleton Data Capturing](https://dl.acm.org/doi/10.1145/3737904.3768536) | [Code](https://github.com/weixijia/Vomme) | ANAI (MobiCom Workshop) | 2025 | Addresses the lack of open-source solutions for time-aligned multi-sensor recording by introducing Vomee, a multimodal platform that captures synchronized video, audio, mmWave, and skeleton data with hardware-level interference avoidance. |
