@@ -445,6 +445,14 @@
       transition: transform 0.16s ease;
     }
 
+    .badge.tracking {
+      white-space: normal;
+      line-height: 1.25;
+      border-radius: 10px;
+      background: var(--project-bg);
+      color: var(--project);
+    }
+
     .badge-artifact[href]:hover { transform: translateY(-1px); }
     .badge-artifact.code { border-color: transparent; background: var(--green-bg); color: var(--green); }
     .badge-artifact.dataset { border-color: transparent; background: var(--dataset-bg); color: var(--dataset); }
@@ -896,7 +904,7 @@
 
       const artifactEl = document.getElementById("artifact-filters");
       artifactEl.innerHTML = "";
-      for (const artifact of ["Code", "Dataset", "Project", "Baseline", "N/A"]) {
+      for (const artifact of ["Code", "Dataset", "Project", "Baseline", "Tracking", "N/A"]) {
         const count = countPapers("artifact", artifact);
         if (!count) continue;
         artifactEl.appendChild(buildFilterItem({
@@ -964,20 +972,21 @@
     }
 
     function artifactLabels(paper) {
+      if (paper.resource_status === "tracking") return ["Tracking"];
       const links = paperArtifacts(paper);
-      return links.length ? links.map(link => link.label) : ["N/A"];
+      return links.length ? links.map(link => link.label.startsWith("Dataset (") ? "Dataset" : link.label) : ["N/A"];
     }
 
     function artifactMarkup(paper) {
       const links = paperArtifacts(paper).map(({label, url}) =>
-        `<a href="${escapeHtml(url)}" class="badge badge-artifact ${escapeHtml(label.toLowerCase())}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${escapeHtml(label)}
+        `<a href="${escapeHtml(url)}" class="badge badge-artifact ${escapeHtml(label.split(" ")[0].toLowerCase())}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${escapeHtml(label)}
           <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
             <path d="M7 17 17 7"></path><path d="M8 7h9v9"></path>
           </svg>
         </a>`);
       for (const {label, url} of paper.artifact_notes || []) {
         links.push(url
-          ? `<a class="badge" href="${escapeHtml(url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${escapeHtml(label)}</a>`
+          ? `<a class="badge${paper.resource_status === "tracking" ? " tracking" : ""}" href="${escapeHtml(url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${escapeHtml(label)}</a>`
           : `<span class="badge">${escapeHtml(label)}</span>`);
       }
       return links.join(" ");

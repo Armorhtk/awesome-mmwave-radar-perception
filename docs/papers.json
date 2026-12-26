@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total": 751,
-    "generated_at": "2026-12-26T08:48:13Z",
+    "total": 742,
+    "generated_at": "2026-12-26T11:12:15Z",
     "ranking_editions": {
       "ccf": "2026",
       "cas": "2025",
@@ -34063,40 +34063,6 @@
       }
     },
     {
-      "id": "url:ieeexplore-ieee-org-abstract-document-11809133",
-      "title": "Systematic Review of Radar–Vision Multimodal Fusion for Autonomous Driving Perception",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11809133",
-      "publication": "International Conference on Electronics, Communications and Intelligent Sensing (ICECIS)",
-      "year": 2026,
-      "import_order": 729,
-      "artifact_label": "N/A",
-      "artifact_url": null,
-      "topic_id": "autonomous-driving-drone__sensor-fusion-techniques",
-      "summary": "Surveys how driving systems combine radar and camera measurements, covering bird's-eye-view fusion, imaging radar and knowledge transfer from LiDAR.",
-      "venue_id": null,
-      "venue_short_name": "International Conference on Electronics, Communications and Intelligent Sensing (ICECIS)",
-      "venue_type": "unknown",
-      "venue_track": "unknown",
-      "rankings": {}
-    },
-    {
-      "id": "arxiv:2612.01612",
-      "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
-      "url": "https://arxiv.org/abs/2612.01612",
-      "publication": "arXiv",
-      "year": 2026,
-      "import_order": 730,
-      "artifact_label": "N/A",
-      "artifact_url": null,
-      "topic_id": "autonomous-driving-drone__sensor-fusion-techniques",
-      "summary": "Tests whether driving vision-language models report measured distances and motion accurately by replacing, removing and degrading LiDAR and radar inputs.",
-      "venue_id": "preprint:arxiv",
-      "venue_short_name": "arXiv",
-      "venue_type": "preprint",
-      "venue_track": "unknown",
-      "rankings": {}
-    },
-    {
       "id": "url:neurips-cc-virtual-2026-loc-atlanta-poster-139019",
       "title": "DopplerWild: A Doppler Dataset and Benchmark for Human Kinematic Understanding in the Wild",
       "url": "https://neurips.cc/virtual/2026/loc/atlanta/poster/139019",
@@ -34124,23 +34090,6 @@
       "rankings": {}
     },
     {
-      "id": "arxiv:2611.37802",
-      "title": "First-Frame Guided Target Propagation for Vision-Radar Beam Prediction in Crowded V2I",
-      "url": "https://arxiv.org/abs/2611.37802",
-      "publication": "arXiv",
-      "year": 2026,
-      "import_order": 732,
-      "artifact_label": "N/A",
-      "artifact_url": null,
-      "topic_id": "other-areas",
-      "summary": "Propagates a vehicle box from the first camera frame to isolate the target's radar returns and predict its communication beam in crowded traffic.",
-      "venue_id": "preprint:arxiv",
-      "venue_short_name": "arXiv",
-      "venue_type": "preprint",
-      "venue_track": "unknown",
-      "rankings": {}
-    },
-    {
       "id": "url:neurips-cc-virtual-2026-loc-sydney-poster-152074",
       "title": "RadarMAE: Injecting Physical Inductive Biases into Masked Autoencoders for Advanced Radar Object Detection",
       "url": "https://neurips.cc/virtual/2026/loc/sydney/poster/152074",
@@ -34156,109 +34105,6 @@
       "venue_type": "conference",
       "venue_track": "main",
       "rankings": {}
-    },
-    {
-      "id": "url:www-mdpi-com-1424-8220-26-23-7498",
-      "title": "A Method for Automotive FMCW Millimeter-Wave Radar Interference Mitigation Based on MS-FCN and TAPL-FT",
-      "url": "https://www.mdpi.com/1424-8220/26/23/7498",
-      "publication": "Sensors",
-      "year": 2026,
-      "import_order": 734,
-      "artifact_label": "N/A",
-      "artifact_url": null,
-      "topic_id": "radar-foundational-technologies__signal-processing-parameter-estimation",
-      "summary": "Suppresses interference between automotive FMCW radars with a multiscale convolutional network and a perceptual loss that preserves weak target peaks during fine-tuning.",
-      "venue_id": "journal:sensors",
-      "venue_short_name": "Sensors",
-      "venue_type": "journal",
-      "venue_track": "unknown",
-      "rankings": {
-        "cas": {
-          "value": "3",
-          "categories": [
-            {
-              "category": "综合性期刊",
-              "rank": "3"
-            }
-          ],
-          "subject_categories": [
-            {
-              "category": "CHEMISTRY, ANALYTICAL 分析化学",
-              "rank": "3 [30/106]"
-            },
-            {
-              "category": "ENGINEERING, ELECTRICAL & ELECTRONIC 工程：电子与电气",
-              "rank": "3 [135/352]"
-            },
-            {
-              "category": "INSTRUMENTS & INSTRUMENTATION 仪器仪表",
-              "rank": "3 [25/76]"
-            }
-          ],
-          "top": "否",
-          "indexing": "SCIE",
-          "edition": "2025",
-          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/FQBJCR2025-UTF8.csv",
-          "source_sha256": "481224dca2cacc1cce49afb44c968d734c834e498e5ff054f15efb5a548789fc",
-          "source_name": "ShowJCR",
-          "source_journal": "SENSORS"
-        },
-        "jcr": {
-          "value": "Q2",
-          "categories": [
-            {
-              "category": "CHEMISTRY, ANALYTICAL",
-              "rank": "Q2"
-            },
-            {
-              "category": "ENGINEERING, ELECTRICAL & ELECTRONIC",
-              "rank": "Q2"
-            },
-            {
-              "category": "INSTRUMENTS & INSTRUMENTATION",
-              "rank": "Q2"
-            }
-          ],
-          "subject_categories": [],
-          "top": "",
-          "indexing": "SCIE",
-          "edition": "2025",
-          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/JCR2025-UTF8.csv",
-          "source_sha256": "e9a0402f505264a796615bcec697f843af08dbce023ce67164c0f6f4709207c4",
-          "source_name": "ShowJCR",
-          "source_journal": "SENSORS"
-        },
-        "xr": {
-          "value": "3",
-          "categories": [
-            {
-              "category": "综合性期刊",
-              "rank": "3"
-            }
-          ],
-          "subject_categories": [
-            {
-              "category": "分析化学",
-              "rank": "2 区"
-            },
-            {
-              "category": "工程：电子与电气",
-              "rank": "3 区"
-            },
-            {
-              "category": "仪器仪表",
-              "rank": "3 区"
-            }
-          ],
-          "top": "—",
-          "indexing": "Web of Science (SCIE); Scopus",
-          "edition": "2026",
-          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/XR2026-UTF8.csv",
-          "source_sha256": "8bffe4bdcae8f710c756e0138d93219bb53555eae23827c20287bc9200a027e6",
-          "source_name": "ShowJCR",
-          "source_journal": "SENSORS"
-        }
-      }
     },
     {
       "id": "url:openreview-net-forumid-ydhjtvn3bf",
@@ -34284,130 +34130,10 @@
       "publication": "IEEE Internet of Things Journal",
       "year": 2026,
       "import_order": 736,
-      "artifact_label": "N/A",
-      "artifact_url": null,
+      "artifact_label": "Code",
+      "artifact_url": "https://github.com/nitw1998/RCFM",
       "topic_id": "human-sensing-healthcare__vital-signs-biometric-identification",
       "summary": "Reconstructs electrocardiograms from mmWave radar cardiograms or optical pulse signals using conditional flow matching that emphasizes diagnostically important waveform regions.",
-      "venue_id": "journal:ieee-internet-of-things-journal",
-      "venue_short_name": "IEEE IoT J",
-      "venue_type": "journal",
-      "venue_track": "unknown",
-      "rankings": {
-        "ccf": {
-          "value": "C",
-          "categories": [
-            {
-              "category": "计算机网络",
-              "rank": "C"
-            }
-          ],
-          "subject_categories": [],
-          "top": "",
-          "indexing": "",
-          "edition": "2026",
-          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/CCF2026-UTF8.csv",
-          "source_sha256": "0104e5431fbf522ca0511a93a6169723831ec7515a9d5efe0f7df415f5157ed8",
-          "source_name": "ShowJCR",
-          "source_journal": "IEEE Internet of Things Journal"
-        },
-        "cas": {
-          "value": "2",
-          "categories": [
-            {
-              "category": "计算机科学",
-              "rank": "2"
-            }
-          ],
-          "subject_categories": [
-            {
-              "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS 计算机：信息系统",
-              "rank": "1 [15/249]"
-            },
-            {
-              "category": "TELECOMMUNICATIONS 电信学",
-              "rank": "1 [9/119]"
-            },
-            {
-              "category": "ENGINEERING, ELECTRICAL & ELECTRONIC 工程：电子与电气",
-              "rank": "2 [33/352]"
-            }
-          ],
-          "top": "是",
-          "indexing": "SCIE",
-          "edition": "2025",
-          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/FQBJCR2025-UTF8.csv",
-          "source_sha256": "481224dca2cacc1cce49afb44c968d734c834e498e5ff054f15efb5a548789fc",
-          "source_name": "ShowJCR",
-          "source_journal": "IEEE Internet of Things Journal"
-        },
-        "jcr": {
-          "value": "Q1",
-          "categories": [
-            {
-              "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
-              "rank": "Q1"
-            },
-            {
-              "category": "ENGINEERING, ELECTRICAL & ELECTRONIC",
-              "rank": "Q1"
-            },
-            {
-              "category": "TELECOMMUNICATIONS",
-              "rank": "Q1"
-            }
-          ],
-          "subject_categories": [],
-          "top": "",
-          "indexing": "SCIE",
-          "edition": "2025",
-          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/JCR2025-UTF8.csv",
-          "source_sha256": "e9a0402f505264a796615bcec697f843af08dbce023ce67164c0f6f4709207c4",
-          "source_name": "ShowJCR",
-          "source_journal": "IEEE Internet of Things Journal"
-        },
-        "xr": {
-          "value": "1",
-          "categories": [
-            {
-              "category": "计算机科学",
-              "rank": "1"
-            }
-          ],
-          "subject_categories": [
-            {
-              "category": "计算机：信息系统",
-              "rank": "1 区"
-            },
-            {
-              "category": "工程：电子与电气",
-              "rank": "1 区"
-            },
-            {
-              "category": "电信学",
-              "rank": "1 区"
-            }
-          ],
-          "top": "Top",
-          "indexing": "Web of Science (SCIE); Scopus",
-          "edition": "2026",
-          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/XR2026-UTF8.csv",
-          "source_sha256": "8bffe4bdcae8f710c756e0138d93219bb53555eae23827c20287bc9200a027e6",
-          "source_name": "ShowJCR",
-          "source_journal": "IEEE Internet of Things Journal"
-        }
-      }
-    },
-    {
-      "id": "url:ieeexplore-ieee-org-abstract-document-11812560",
-      "title": "Multi-Target Human Activity Recognition with Millimeter-Wave Radar via Target Separation and Attention Enhancement",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11812560",
-      "publication": "IEEE Internet of Things Journal",
-      "year": 2026,
-      "import_order": 737,
-      "artifact_label": "N/A",
-      "artifact_url": null,
-      "topic_id": "human-sensing-healthcare__human-activity-recognition-har",
-      "summary": "Separates people in range–Doppler maps, tracks their identities across frames and applies spatial and channel attention to recognize each person's activity.",
       "venue_id": "journal:ieee-internet-of-things-journal",
       "venue_short_name": "IEEE IoT J",
       "venue_type": "journal",
@@ -34526,6 +34252,13 @@
       "import_order": 738,
       "artifact_label": "N/A",
       "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "Code release planned",
+          "url": "https://arxiv.org/abs/2611.34754"
+        }
+      ],
+      "resource_status": "tracking",
       "topic_id": "radar-foundational-technologies__signal-processing-parameter-estimation",
       "summary": "Divides radar sensing pipeline design among specialized agents that test hardware and processing choices using radio simulations, sensor emulation and device feedback.",
       "venue_id": "preprint:arxiv",
@@ -34644,8 +34377,15 @@
       "publication": "ACCV",
       "year": 2026,
       "import_order": 740,
-      "artifact_label": "Project",
-      "artifact_url": "https://yokonk.github.io/through-wall-mmWavehpe/",
+      "artifact_label": "N/A",
+      "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "Code release planned",
+          "url": "https://yokonk.github.io/through-wall-mmWavehpe/"
+        }
+      ],
+      "resource_status": "tracking",
       "topic_id": "human-sensing-healthcare__pose-estimation-skeletal-tracking-human-motion",
       "summary": "Compensates for signal attenuation through walls and refines sparse radar returns from limbs to reconstruct human poses behind obstacles.",
       "venue_id": null,
@@ -34661,8 +34401,8 @@
       "publication": "NeurIPS",
       "year": 2026,
       "import_order": 741,
-      "artifact_label": "Project",
-      "artifact_url": "https://mmlip-project.github.io/",
+      "artifact_label": "Code",
+      "artifact_url": "https://github.com/Jeongwan-Shin/repo_mmLIP",
       "topic_id": "radar-foundational-technologies__foundational-models-representation-learning-about-radar-signals",
       "summary": "Weights individual radar points by confidence during contrastive training to align mmWave observations with text for retrieval, captioning and question answering.",
       "venue_id": "conference:neurips",
@@ -34785,131 +34525,6 @@
       }
     },
     {
-      "id": "url:ieeexplore-ieee-org-abstract-document-11828310",
-      "title": "Real-Time Room Boundary Estimation using Stationary mmWave Radars with Minimal Antennas",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11828310",
-      "publication": "IEEE Transactions on Mobile Computing",
-      "year": 2026,
-      "import_order": 743,
-      "artifact_label": "N/A",
-      "artifact_url": null,
-      "topic_id": "radar-foundational-technologies__signal-processing-parameter-estimation",
-      "summary": "Estimates room boundaries with a stationary mmWave radar by accumulating multipath reflections from occupants and using the geometry of their ghost points.",
-      "venue_id": "journal:ieee-transactions-on-mobile-computing",
-      "venue_short_name": "IEEE TMC",
-      "venue_type": "journal",
-      "venue_track": "unknown",
-      "rankings": {
-        "ccf": {
-          "value": "A",
-          "categories": [
-            {
-              "category": "计算机网络",
-              "rank": "A"
-            }
-          ],
-          "subject_categories": [],
-          "top": "",
-          "indexing": "",
-          "edition": "2026",
-          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/CCF2026-UTF8.csv",
-          "source_sha256": "0104e5431fbf522ca0511a93a6169723831ec7515a9d5efe0f7df415f5157ed8",
-          "source_name": "ShowJCR",
-          "source_journal": "IEEE Transactions on Mobile Computing"
-        },
-        "cas": {
-          "value": "1",
-          "categories": [
-            {
-              "category": "计算机科学",
-              "rank": "1"
-            }
-          ],
-          "subject_categories": [
-            {
-              "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS 计算机：信息系统",
-              "rank": "1 [14/249]"
-            },
-            {
-              "category": "TELECOMMUNICATIONS 电信学",
-              "rank": "1 [8/119]"
-            }
-          ],
-          "top": "是",
-          "indexing": "SCIE",
-          "edition": "2025",
-          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/FQBJCR2025-UTF8.csv",
-          "source_sha256": "481224dca2cacc1cce49afb44c968d734c834e498e5ff054f15efb5a548789fc",
-          "source_name": "ShowJCR",
-          "source_journal": "IEEE TRANSACTIONS ON MOBILE COMPUTING"
-        },
-        "jcr": {
-          "value": "Q1",
-          "categories": [
-            {
-              "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
-              "rank": "Q1"
-            },
-            {
-              "category": "TELECOMMUNICATIONS",
-              "rank": "Q1"
-            }
-          ],
-          "subject_categories": [],
-          "top": "",
-          "indexing": "SCIE",
-          "edition": "2025",
-          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/JCR2025-UTF8.csv",
-          "source_sha256": "e9a0402f505264a796615bcec697f843af08dbce023ce67164c0f6f4709207c4",
-          "source_name": "ShowJCR",
-          "source_journal": "IEEE TRANSACTIONS ON MOBILE COMPUTING"
-        },
-        "xr": {
-          "value": "2",
-          "categories": [
-            {
-              "category": "计算机科学",
-              "rank": "2"
-            }
-          ],
-          "subject_categories": [
-            {
-              "category": "计算机：信息系统",
-              "rank": "2 区"
-            },
-            {
-              "category": "电信学",
-              "rank": "2 区"
-            }
-          ],
-          "top": "Top",
-          "indexing": "Web of Science (SCIE); Scopus",
-          "edition": "2026",
-          "source_url": "https://raw.githubusercontent.com/hitfyd/ShowJCR/4687a8f608f20aaf004299992f5d347dba009361/%E4%B8%AD%E7%A7%91%E9%99%A2%E5%88%86%E5%8C%BA%E8%A1%A8%E5%8F%8AJCR%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6/XR2026-UTF8.csv",
-          "source_sha256": "8bffe4bdcae8f710c756e0138d93219bb53555eae23827c20287bc9200a027e6",
-          "source_name": "ShowJCR",
-          "source_journal": "IEEE TRANSACTIONS ON MOBILE COMPUTING"
-        }
-      }
-    },
-    {
-      "id": "arxiv:2612.05393",
-      "title": "UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions",
-      "url": "https://arxiv.org/abs/2612.05393",
-      "publication": "arXiv",
-      "year": 2026,
-      "import_order": 744,
-      "artifact_label": "N/A",
-      "artifact_url": null,
-      "topic_id": "autonomous-driving-drone__simultaneous-localization-and-mapping-slam",
-      "summary": "Uses radar returns to protect real surfaces when filtering snow returns, refine LiDAR plane constraints and adapt sensor weights for mapping in adverse weather.",
-      "venue_id": "preprint:arxiv",
-      "venue_short_name": "arXiv",
-      "venue_type": "preprint",
-      "venue_track": "unknown",
-      "rankings": {}
-    },
-    {
       "id": "arxiv:2612.05501",
       "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
       "url": "https://arxiv.org/abs/2612.05501",
@@ -34927,23 +34542,6 @@
       "rankings": {}
     },
     {
-      "id": "arxiv:2612.19145",
-      "title": "Within Budget: Embedded mmWave Human Pose Estimation",
-      "url": "https://arxiv.org/abs/2612.19145",
-      "publication": "arXiv",
-      "year": 2026,
-      "import_order": 746,
-      "artifact_label": "N/A",
-      "artifact_url": null,
-      "topic_id": "human-sensing-healthcare__pose-estimation-skeletal-tracking-human-motion",
-      "summary": "Redesigns radar preprocessing and temporal pose estimation to fit the limited working memory of microcontrollers running embedded human sensing systems.",
-      "venue_id": "preprint:arxiv",
-      "venue_short_name": "arXiv",
-      "venue_type": "preprint",
-      "venue_track": "unknown",
-      "rankings": {}
-    },
-    {
       "id": "arxiv:2612.21097",
       "title": "LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR-RADAR 3D Detection",
       "url": "https://arxiv.org/abs/2612.21097",
@@ -34954,10 +34552,11 @@
       "artifact_url": null,
       "artifact_notes": [
         {
-          "label": "Code (coming soon)",
+          "label": "Code release planned",
           "url": "https://github.com/wooseong97/LiRA-Merge"
         }
       ],
+      "resource_status": "tracking",
       "topic_id": "autonomous-driving-drone__3d-object-detection-classification",
       "summary": "Adjusts the contributions of LiDAR and radar at test time by merging modality-specific model updates to handle adverse weather and sensor failures.",
       "venue_id": "conference:aaai",
@@ -34975,6 +34574,13 @@
       "import_order": 748,
       "artifact_label": "N/A",
       "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "Dataset unverified",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11840197"
+        }
+      ],
+      "resource_status": "tracking",
       "topic_id": "embodied-ai-robotics",
       "summary": "Combines range–time, range–angle and micro-Doppler features to classify eight types of obstacles for assistive navigation, testing on separate recording sessions.",
       "venue_id": "journal:ieee-sensors-journal",
@@ -35095,6 +34701,13 @@
       "import_order": 750,
       "artifact_label": "N/A",
       "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "Code release planned",
+          "url": "https://shengpeng.wang/RaVF/"
+        }
+      ],
+      "resource_status": "tracking",
       "topic_id": "autonomous-driving-drone__scene-flow-motion-prediction",
       "summary": "Estimates dense velocity fields from spatial and Doppler spectra of 4D radar, separating the effects of sensor motion from object motion.",
       "venue_id": "conference:neurips",
@@ -35104,31 +34717,21 @@
       "rankings": {}
     },
     {
-      "id": "arxiv:2612.15153",
-      "title": "RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition",
-      "url": "https://arxiv.org/abs/2612.15153",
-      "publication": "arXiv",
-      "year": 2026,
-      "import_order": 751,
-      "artifact_label": "N/A",
-      "artifact_url": null,
-      "topic_id": "radar-foundational-technologies__foundational-models-representation-learning-about-radar-signals",
-      "summary": "Uses oscillatory second-order dynamics in a spiking state-space model to recognize gestures, estimate poses and process raw FMCW radar sequences.",
-      "venue_id": "preprint:arxiv",
-      "venue_short_name": "arXiv",
-      "venue_type": "preprint",
-      "venue_track": "unknown",
-      "rankings": {}
-    },
-    {
       "id": "arxiv:2612.14077",
       "title": "Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data",
       "url": "https://arxiv.org/abs/2612.14077",
       "publication": "arXiv",
       "year": 2026,
       "import_order": 752,
-      "artifact_label": "Project",
-      "artifact_url": "https://tartanstar.github.io/",
+      "artifact_label": "N/A",
+      "artifact_url": null,
+      "artifact_notes": [
+        {
+          "label": "Data not yet released",
+          "url": "https://radarml.github.io/tartanstar/dataset/"
+        }
+      ],
+      "resource_status": "tracking",
       "topic_id": "autonomous-driving-drone__sensor-fusion-techniques",
       "summary": "Pairs raw mmWave radar samples with synchronized LiDAR, thermal, event and stereo camera recordings across 109 hours of handheld data collection.",
       "venue_id": "preprint:arxiv",
